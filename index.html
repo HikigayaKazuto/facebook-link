@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook Link</title>
+    <style>
+        /* Minimal reset to make the page truly blank and centered */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: white; /* clean blank background */
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+        }
+
+        /* just a simple button — no extra design fluff */
+        .click-btn {
+            background-color: #1877f2;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            font-weight: 500;
+            padding: 14px 32px;
+            border-radius: 40px;
+            cursor: pointer;
+            box-shadow: none;
+            transition: background 0.1s ease;
+            text-decoration: none;
+            display: inline-block;
+            font-family: inherit;
+        }
+
+        /* simple hover effect for usability (optional, but clean) */
+        .click-btn:hover {
+            background-color: #0e62d1;
+        }
+
+        .click-btn:active {
+            transform: scale(0.97);
+        }
+    </style>
+</head>
+<body>
+    <!-- just the button -->
+    <button class="click-btn" id="fbButton">Click</button>
+
+    <script>
+        // Get the button element
+        const button = document.getElementById('fbButton');
+        
+        // Your Facebook page URL
+        const facebookUrl = 'https://www.facebook.com/kirigayaharuka1605';
+        
+        // When button is clicked, navigate to the Facebook page
+        button.addEventListener('click', function() {
+            window.location.href = facebookUrl;
+        });
+    </script>
+</body>
+</html>
